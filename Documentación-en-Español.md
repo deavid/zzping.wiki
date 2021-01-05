@@ -63,6 +63,21 @@ Si quieres usar la versión beta, haz:
 $ git checkout beta
 ```
 
+## Actualizar el repositorio
+
+Igual que en cualuier repositorio git:
+
+`$ git pull`
+
+Si te da conflictos, **haz backup** los ficheros que den problemas y ejecuta:
+
+```
+$ git reset --hard
+$ git pull
+```
+
+Eso borrará tus cambios locales y permitirá que pull funcione. No borra los logs, pero sí los cambios en el código o en los ficheros de configuración.
+
 ## Compilar zzping
 
 El repositorio tiene tres programas distintos, simplemente compila cada uno de ellos por separado:
