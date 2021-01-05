@@ -6,6 +6,9 @@
 
 * git - para clonar el repositorio
 * curl - para descargar e instalar rustup
+
+### Compilar zzpingd & zzpinglib
+
 * build-essential - para poder compilar varias de las dependencias
 
 ### Compilar zzping-gui
@@ -27,6 +30,7 @@
 ### Linea de comandos para instalar dependencias
 
 ```
+$ sudo apt install git curl 
 $ sudo apt install git curl build-essential
 $ sudo apt install pkgconf libx11-dev libxrender-dev xserver-xorg-dev libexpat1-dev
 $ sudo apt install libvulkan libvulkan-dev mesa-vulkan-drivers vulkan-utils
