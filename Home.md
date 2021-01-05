@@ -2,6 +2,8 @@ Welcome to the zzping wiki!
 
 Here is a demo of zzping-gui reading several days worth of data, with gaps: 
 
+[![zzping-gui Demo video](https://img.youtube.com/vi/sOz8lG0MxJE/0.jpg)](https://www.youtube.com/watch?v=sOz8lG0MxJE)
+
 https://youtu.be/sOz8lG0MxJE
 
 * 6.7 Million points processed into the view
