@@ -11,3 +11,5 @@ https://youtu.be/sOz8lG0MxJE
 * Aggregates data for a seamless zoom
 * Grey areas indicate in-flight packets (packets about to be lost)
 * Red areas indicate either packet-loss or gaps in data. (Data in video has gaps, but no packet-loss)
+
+![Three Windows Synced](images/three_windows_synced.png)
