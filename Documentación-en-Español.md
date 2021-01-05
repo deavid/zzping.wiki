@@ -1,6 +1,73 @@
 # Cómo compilar & instalar
 
-TBD.
+## Paquetes necesarios: (Ubuntu 18.04)
+
+### Instalación de Rust y descarga del Repositorio
+
+* git - para clonar el repositorio
+* curl - para descargar e instalar rustup
+* build-essential - para poder compilar varias de las dependencias
+
+### Compilar zzping-gui
+
+**X11**:
+* pkgconf
+* libx11-dev
+* libxrender-dev
+* xserver-xorg-dev
+* libexpat1-dev
+
+**Vulkan**: (Motor gráfico)
+* libvulkan libvulkan-dev mesa-vulkan-drivers vulkan-utils
+
+(mesa-vulkan-drivers es adecuado para gráficas Intel. NVidia tiene un paquete propio)
+
+**NOTA:** mesa-vulkan-drivers o equivalente es necesario para **ejecutar** el programa, no para compilarlo.
+
+### Linea de comandos para instalar dependencias
+
+```
+$ sudo apt install git curl build-essential
+$ sudo apt install pkgconf libx11-dev libxrender-dev xserver-xorg-dev libexpat1-dev
+$ sudo apt install libvulkan libvulkan-dev mesa-vulkan-drivers vulkan-utils
+```
+
+## Instalar RustUp según la web
+
+Este programa no tiene ningún requisito especial, simplemente la documentación da por sentado que Cargo y Rust están instalados.
+
+`$ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
+
+Ver: https://www.rust-lang.org/tools/install
+
+## Descargar este repositorio
+
+Como cualquier repositorio Git:
+
+```
+$ cd
+$ mkdir -p git/rust
+$ cd git/rust
+$ git clone https://github.com/deavid/zzping.git
+$ cd zzping
+$ ls
+```
+
+Si quieres usar la versión beta, haz:
+
+```
+$ git checkout beta
+```
+
+## Compilar zzping
+
+El repositorio tiene tres programas distintos, simplemente compila cada uno de ellos por separado:
+
+```
+$ cd zzpinglib; cargo build; cargo build --release; cd ..
+$ cd zzpingd; cargo build; cargo build --release; cd ..
+$ cd zzping-gui; cargo build; cargo build --release; cd ..
+```
 
 # Pasos una vez instalado
 
