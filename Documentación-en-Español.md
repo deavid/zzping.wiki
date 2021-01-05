@@ -53,3 +53,21 @@ Luego, vamos a la GUI y pasamos el fichero que queramos:
 $ cd zzping-gui/
 $ cargo run --release -i ../dataread-9.9.9.9-20201201T08.log
 ```
+
+### Agregar varios ficheros en uno solo
+
+La GUI solo soporta visualizar un fichero a la vez, pero es posible juntar varios ficheros en uno. Simplemente le pasamos la lista de ficheros a datareadq y generará un fichero único completo:
+
+```
+$ cargo run --release --bin datareadq -- \
+  -i ../zzpingd/logs/pingd-log-9.9.9.9-20201201T*.log \
+  -o ../dataread-9.9.9.9-20201201-day.log
+```
+
+Hay que tener en cuenta que los ficheros se agregan en el mismo orden que se pasa la llamada, y que Bash (o otras shells) despliegan los wildcards alfabéticamente. Esto debería funcionar correctamente, pero si el fichero se genera sin un orden estrictamente incremental causará problemas al visualizar.
+
+También, si hay huecos, la visualización dará algunos problemas menores, aunque consigue mostrarlo bastante bien.
+
+Es importante no mezclar ficheros de distintos hosts, ya que los ficheros no contienen la información de a qué host pertenecen y la GUI terminará mezclándolo todo.
+
+Es posible unir un día o incluso una semana, pero es poco recomendable intentar visualizar más, ya que la GUI cargará todos los datos en memoria y puede agotar la memoria del equipo en el proceso. El arranque también será bastante lento si se intenta visualizar una semana o más.
