@@ -1,5 +1,7 @@
 Welcome to the zzping wiki!
 
+* [Spanish docs](https://github.com/deavid/zzping/wiki/Documentaci%C3%B3n-en-Espa%C3%B1ol)
+
 Here is a demo of zzping-gui reading several days worth of data, with gaps: 
 
 [![zzping-gui Demo video](https://img.youtube.com/vi/sOz8lG0MxJE/0.jpg)](https://www.youtube.com/watch?v=sOz8lG0MxJE)
