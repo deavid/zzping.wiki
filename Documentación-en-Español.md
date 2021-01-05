@@ -42,7 +42,9 @@ Para transformar un fichero, ejecuta:
 
 ```
 $ cd zzpinglib
-$ cargo run --release --bin datareadq -- -i ../zzpingd/logs/pingd-log-9.9.9.9-20201201T08.log -o ../dataread-9.9.9.9-20201201T08.log
+$ cargo run --release --bin datareadq -- \
+  -i ../zzpingd/logs/pingd-log-9.9.9.9-20201201T08.log \
+  -o ../dataread-9.9.9.9-20201201T08.log
 ```
 
 Luego, vamos a la GUI y pasamos el fichero que queramos:
