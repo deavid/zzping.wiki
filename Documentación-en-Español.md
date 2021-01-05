@@ -37,3 +37,17 @@ Esto se conectará por UDP al servidor zzpingd. Por defecto viene configurado a 
 **NOTA**: Esta funcionalidad está disponible a partir de la versión 0.2, que actualmente está en la rama beta.
 
 En estos momentos los logs de zzpingd son incompatibles con zzping-gui, ya que este último usa un formato más comprimido. Para poder ver los logs hay que primero transformarlo. Las utilidades para leer y transformar estos ficheros están en zzpinglib.
+
+Para transformar un fichero, ejecuta:
+
+```
+$ cd zzpinglib
+$ cargo run --release --bin datareadq -- -i ../zzpingd/logs/pingd-log-9.9.9.9-20201201T08.log -o ../dataread-9.9.9.9-20201201T08.log
+```
+
+Luego, vamos a la GUI y pasamos el fichero que queramos:
+
+```
+$ cd zzping-gui/
+$ cargo run --release -i ../dataread-9.9.9.9-20201201T08.log
+```
