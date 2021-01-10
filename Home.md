@@ -14,4 +14,10 @@ https://youtu.be/sOz8lG0MxJE
 * Grey areas indicate in-flight packets (packets about to be lost)
 * Red areas indicate either packet-loss or gaps in data. (Data in video has gaps, but no packet-loss)
 
+## Screenshot of three zzping-gui of different host synced to the same point
+
 ![Three Windows Synced](images/three_windows_synced.png)
+
+## Screenshot of zzping-gui at real-time
+
+![real-time](images/ping-realtime.png)
