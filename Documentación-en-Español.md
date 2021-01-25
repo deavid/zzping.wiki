@@ -7,7 +7,7 @@
 * git - para clonar el repositorio
 * curl - para descargar e instalar rustup
 
-### Compilar zzpingd & zzpinglib
+### Compilar zzping-daemon & zzping-lib
 
 * build-essential - para poder compilar varias de las dependencias
 
