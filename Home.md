@@ -18,4 +18,4 @@ https://youtu.be/sOz8lG0MxJE
 
 ## Screenshot of zzping-gui at real-time
 
-![real-time](images/ping-realtime.png)
+![real-time](images/ping-realtime-2.png)
